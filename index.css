@@ -1,0 +1,36 @@
+h1{
+    text-align: center;
+}
+p{
+    text-align: justify;
+    width: 150px;
+}
+.visible{
+    padding: 10px;
+    margin-left: 44%;
+     overflow: visible;
+    height: 100px;
+    background-color: aqua;
+}
+.hidden{
+    padding: 10px;
+    margin-left: 44%;
+     overflow:hidden;
+    height: 100px;
+    background-color: aqua;
+}
+.scroll{
+    padding: 10px;
+    margin-left: 44%;
+     overflow: scroll;
+    height: 100px;
+    background-color: aqua;
+}
+.auto{
+    padding: 10px;
+    margin-left: 44%;
+     overflow: auto;
+    height: 100px;
+    background-color: aqua;
+}
+
